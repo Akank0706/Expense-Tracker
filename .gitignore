@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+venv/
+*.pyc
+.streamlit/
+outputs/
+data/raw/
+data/processed/
